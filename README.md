@@ -4,7 +4,7 @@ Fourth-year Computer Science undergraduate at the University of Colombo School o
 
 **B.Sc. (Honours) in Computer Science
 University of Colombo School of Computing, 2023 to present.**
-- GPA 3.83/4.0
+- GPA 3.85/4.0
 
 ## Experience
 
